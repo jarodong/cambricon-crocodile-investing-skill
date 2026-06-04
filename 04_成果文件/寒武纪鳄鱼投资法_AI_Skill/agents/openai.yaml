@@ -1,0 +1,8 @@
+interface:
+  display_name: "寒武纪鳄鱼投资法"
+  short_description: "周期资源股研究与代理回测"
+  brand_color: "#256D5A"
+  default_prompt: "Use $cambricon-crocodile-investing to build a project card, risk list, and proxy backtest plan for an A-share cyclical resource candidate."
+
+policy:
+  allow_implicit_invocation: true
